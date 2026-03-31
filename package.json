@@ -1,0 +1,19 @@
+{
+  "name": "lovable-baba",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "update-browserslist": "npx update-browserslist-db@latest",
+    "prebuild": "npm run update-browserslist",
+    "build": "cd FRONTEND && vite build",
+    "preview": "cd FRONTEND && vite preview"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.17.1",
+    "socket.io-client": "^4.8.1"
+  }
+}
